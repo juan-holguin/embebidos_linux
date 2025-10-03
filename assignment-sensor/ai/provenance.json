@@ -1,0 +1,6 @@
+{
+  "tool": "ChatGPT",
+  "model": "GPT-5 Thinking mini",
+  "date": "2025-10-02",
+  "notes": "Usado para diseño de código, revisión y generación de README/makefile. Ver prompt-log.md para prompts y respuestas resumidas."
+}
